@@ -106,11 +106,13 @@ If you use SymDCT in your research, please cite the software release:
 The DOI above refers to all versions and resolves to the latest release.
 The DOI of a particular version is listed on the Zenodo page of that release.
 
-The method implemented in SymDCT is described in the accompanying paper:
+The method and the package are described in the preprint:
 
 > P. V. Vladimirov, *SymDCT: Symbolic diffusion-tensor computation from
-> atomic-scale jump kinetics in anisotropic crystals*, Computer Physics
-> Communications, to be submitted.
+> atomic-scale jump kinetics in anisotropic crystals*, arXiv:2612.03347
+> (2026). https://doi.org/10.48550/arXiv.2612.03347
+
+The preprint will be developed into two papers, one on the method and one on the package.
 
 # Author and License
 
