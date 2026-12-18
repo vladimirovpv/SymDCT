@@ -13,7 +13,7 @@
 
 ---
 # Current Status
-> **Status:** Version 0.1.1. Active development.
+> **Status:** Version 0.1.2. Active development.
 
 # What is SymDCT?
 **SymDCT** (Symbolic Diffusion Coefficient Tensor) is
